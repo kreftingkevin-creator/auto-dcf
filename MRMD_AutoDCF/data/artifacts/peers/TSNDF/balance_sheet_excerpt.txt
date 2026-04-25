@@ -1,0 +1,29 @@
+TerrAscend Corp (TSNDF) — Balance Sheet excerpt
+Source: TerrAscend Q4 2025 / Full Year 2025 results (March 12, 2026); Q3 2025 results (Nov 6, 2025)
+URL: https://ir.terrascend.com/news-events/press-releases/detail/276/terrascend-reports-fourth-quarter-and-full-year-2025-financial-results
+URL: https://www.globenewswire.com/news-release/2025/11/06/3182465/0/en/TerrAscend-Reports-Third-Quarter-2025-Financial-Results.html
+
+Key items as of December 31, 2025 (Q4 2025 update; some Q3 2025 data shown for context):
+  Cash and cash equivalents (Q3 2025):                $36.6 million
+  Total debt (per companiesmarketcap):                ~$230 million (interest-bearing, excludes operating leases)
+       — Completed $79 million non-dilutive refinancing of senior secured syndicated term loan
+       — Additional uncommitted term loan facility of up to $35M for strategic M&A
+       — No material debt maturities until late 2028
+
+FY 2025 cash flow generation:
+  Net cash from continuing operations (FY):           $33.9 million
+  Free cash flow (FY):                                $25.3 million
+  14th consecutive quarter of positive cash flow from continuing operations
+  Sale of majority of Michigan operations completed; net proceeds applied to debt reduction
+
+Market data (retrieval 2026-04-25):
+  Market capitalization (Apr 7, 2026):                 ~$0.18 billion ($180 million)
+  Shares outstanding:                                  292,394,258 (Q1 2026)
+  Beta:                                                1.41 (per public sources, Feb 2026)
+
+Sources:
+- TerrAscend Q4 2025 press release (Mar 12, 2026)
+- TerrAscend Q3 2025 press release (Nov 6, 2025)
+- companiesmarketcap.com (TSNDF market cap & total debt)
+- macrotrends.net market cap historical
+- Yahoo Finance balance sheet TSNDF

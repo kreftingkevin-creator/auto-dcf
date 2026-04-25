@@ -1,0 +1,13 @@
+Source: SEC filings record and earnings press releases
+URLs:
+- https://www.globenewswire.com/news-release/2025/03/05/3037810/0/en/MariMed-Reports-Fourth-Quarter-and-Full-Year-2024-Earnings.html
+- https://www.stocktitan.net/sec-filings/MRMD/10-k-marimed-inc-files-annual-report-11dd26ee9c27.html
+Retrieved: 2026-04-25
+
+Excerpt:
+"MariMed Inc., a leading multistate cannabis operator, announced its financial results for the
+fourth quarter and year ended December 31, 2024." The filing details the company's results
+"for the fiscal year ended December 31, 2024."
+
+Fiscal year end: December 31 (calendar year).
+Reporting currency: US Dollars (USD) — US issuer filing with the SEC.

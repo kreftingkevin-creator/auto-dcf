@@ -1,0 +1,49 @@
+Source: Kroll (formerly Duff & Phelps) Cost of Capital Navigator size-premium tables;
+cross-checked with academic literature (QuickRead, Pepperdine Journal of Entrepreneurial Finance,
+Hectelion size-premium summaries).
+URLs:
+- https://www.kroll.com/en/tools-and-platforms/cost-of-capital/us-cost-of-capital
+- https://quickreadbuzz.com/2019/11/06/business-valuation-kevin-zanni-equity-size-premium/
+- https://digitalcommons.pepperdine.edu/cgi/viewcontent.cgi?article=1498&context=jef
+Retrieval date: 2026-04-25
+
+Company context — MariMed Inc (MRMD):
+- Market cap (April 2026): approximately $25-30 million USD (price ~$0.076 x ~382M shares
+  diluted — see step_00a).
+- This places MRMD in the smallest CRSP decile (10b / 10z subdecile per the Kroll breakout)
+  — companies with market cap below ~$185 million.
+
+Published Kroll/Duff & Phelps size premiums (CRSP-decile based):
+- Decile 10 (smallest decile): ~5.22%-5.78% (most recent published vintages)
+- Subdecile 10a (~$185M-$322M): 3.71% (as of Dec 31, 2018 vintage)
+- Subdecile 10b (~$2.5M-$185M): 8.25% (as of Dec 31, 2018 vintage)
+- Subdecile 10z (smallest of 10b, distressed/speculative): historically 11.17%-11.77%
+  (range observed 2012-2022 per Kroll Cost of Capital Navigator)
+- Micro-cap composite (deciles 9-10): 3.39% (Duff & Phelps 2024 published data)
+
+Selected value for AutoDCF: size_premium = 0.0825 (8.25%)
+Reasoning: MariMed's market cap (~$25-30M) sits in subdecile 10b. The Kroll/D&P 10b
+size premium of 8.25% is the directly published figure for that bucket. We do not use
+the 10z premium (~11%+) because that subdecile captures distressed/speculative companies
+trading at extreme multiples and would double-count cannabis-specific business risk that
+will be reflected separately in the WACC adversarial pass. 8.25% is the canonical published
+"smallest sub-decile" size premium.
+
+Confidence: estimated
+Reasoning for "estimated" flag: The 8.25% value is from the Dec-31-2018 published vintage
+of the Duff & Phelps Valuation Handbook (the most recent fully public vintage; current
+vintages live behind the Kroll Cost of Capital Navigator paywall). The 90-day-recency
+audit check therefore cannot be strictly satisfied for size premium, and the spec's own
+fallback rule ("If you can't find a current value, cite a published academic estimate
+and flag confidence=estimated") applies.
+
+Source quote (QuickRead, Zanni 2019):
+"the 10b subdecile includes companies with market capitalizations between $2.5 million and
+$184.8 million with a reported size premium of 8.25 percent (as of December 31, 2018)."
+
+Source quote (Duff & Phelps 2024 micro-cap data summary):
+"the Micro-Cap category (deciles 9-10) has companies ranging from $2.455 million to
+$727.843 million with a size premium of 3.39%"
+
+Source quote (Kroll Cost of Capital Navigator, 10z range):
+"the Kroll 10z size premium has ranged from a high of 11.77% (2012) to 11.17% (2022)."

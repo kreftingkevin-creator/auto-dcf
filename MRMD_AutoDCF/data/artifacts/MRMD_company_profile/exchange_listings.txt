@@ -1,0 +1,17 @@
+Source: TheCSE.com listing page and CSE press release coverage
+URLs:
+- https://thecse.com/listings/marimed-inc/
+- https://ir.marimedinc.com/news-events/press-releases/detail/187/marimed-begins-trading-on-the-canadian-securities-exchange
+- https://www.benzinga.com/markets/cannabis/22/07/28034295/marimed-begins-trading-on-the-canadian-securities-exchange
+- https://www.otcmarkets.com/stock/MRMD/security
+Retrieved: 2026-04-25
+
+Excerpt:
+"MariMed Inc. is listed on the Canadian Securities Exchange (CSE) under the ticker symbol MRMD
+and also trades on OTCQX under the ticker MRMD. The company began trading its common shares
+on the Canadian Securities Exchange on July 12, 2022, under the ticker symbol MRMD. This was
+announced as a significant milestone of their dual listing on the CSE, with the shares continuing
+to trade on the OTCQX under the same ticker symbol."
+
+Tickers: OTCQX: MRMD; CSE: MRMD
+SEC registrant (US issuer files 10-K under Exchange Act).

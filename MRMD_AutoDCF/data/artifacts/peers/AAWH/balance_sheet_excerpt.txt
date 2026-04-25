@@ -1,0 +1,34 @@
+Ascend Wellness Holdings (AAWH) — Balance Sheet excerpt
+Source: AWH Q4 2025 / Full Year 2025 financial results (released March 12, 2026); 8-K filing
+URL: https://www.stocktitan.net/sec-filings/AAWH/8-k-ascend-wellness-holdings-inc-reports-material-event-71adafb4279e.html
+URL: https://awholdings.com/news-release/awh-announces-third-quarter-2025-financial-results/
+
+Key items as of December 31, 2025:
+  Cash and cash equivalents:                          $85.7 million (~$86M)
+  Net debt (total debt less cash less unamortized financing costs):  $215.8 million
+  Total interest-bearing debt (computed):             ~$301.5 million (= net debt + cash)
+       — 12.75% Senior Secured Notes due July 2029, $300M aggregate
+            ($235M issued July 2024; $15M issued Jan 2025; $50M issued May 2025)
+       — Plus ~$9.3M Ohio property mortgage at 8.5% maturing Sep 2030
+       — No significant debt maturities until 2029
+       — Excludes operating lease liabilities
+
+Capital structure:
+  Class A shares outstanding (Nov 6, 2025):            202,269,004
+  Class B shares:                                      65,000
+
+FY 2025 results:
+  Revenue:                                             ~$500.6 million
+  Adjusted EBITDA margin:                              23.4%
+
+Market data (retrieval 2026-04-25):
+  Stock price (April 17, 2026):                        $0.46
+  Market capitalization (April 2026):                  $113.98 million
+  Shares outstanding:                                  ~202.3 million (Class A; Class B negligible)
+  Beta (5Y monthly, Yahoo):                            1.14
+
+Sources:
+- AWH press releases / SEC 8-K filings
+- prnewswire.com on senior secured note placements (Jul 2024, Jan 2025, May 2025)
+- Yahoo Finance key statistics (AAWH)
+- stockanalysis.com / dailypolitical.com market data Apr 2026

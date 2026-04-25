@@ -1,0 +1,19 @@
+Source: SEC EDGAR (CIK 0001522767) and StockTitan SEC filings page
+URL: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1522767
+URL: https://www.stocktitan.net/sec-filings/MRMD/10-k-marimed-inc-files-annual-report-11dd26ee9c27.html
+Retrieved: 2026-04-25
+
+Excerpt:
+"MariMed Inc (MRMD) has submitted its 10-K filing for the fiscal year ended December 31, 2024.
+The report was filed on March 6, 2025. The filing details the company's operations as a multi-state
+cannabis operator in the United States, focusing on the cultivation, production, and retail of
+cannabis products. MariMed Inc. is a U.S. multi-state cannabis operator focused on vertically
+integrated medical and adult-use markets. The company develops, owns, and operates cultivation,
+processing, and Thrive-branded retail facilities, and sells proprietary brands such as Nature's
+Heritage, Betty's Eddies, Bubby's Baked, Vibations, and InHouse. Operations span Massachusetts,
+Delaware, Illinois, Maryland, and Ohio, with additional licensing and management relationships
+in Pennsylvania and New York."
+
+CIK: 0001522767
+Most recent 10-K accession: 0001522767-25-000014 (filed 2025-03-06, for FY ended 2024-12-31)
+Most recent 10-Q accession: 0001522767-25-000224 (filed 2025-11-06, for the quarter ended 2025-09-30)

@@ -1,0 +1,30 @@
+Cresco Labs (CRLBF) — Balance Sheet excerpt
+Source: Cresco Labs Q4 2025 / Full Year 2025 results (March 5, 2026)
+URL: https://www.businesswire.com/news/home/20260305447476/en/Cresco-Labs-Delivers-Q4-2025-Revenue-of-$162-Million-and-Sequential-Margin-Improvement
+URL: https://investors.crescolabs.com/news/news-details/2026/Cresco-Labs-Delivers-Q4-2025-Revenue-of-162-Million-and-Sequential-Margin-Improvement/
+
+Key items as of December 31, 2025:
+  Cash, cash equivalents and restricted cash:         $91 million (current portion)
+       Plus non-current restricted cash:              $3 million
+  Current assets:                                     $259 million
+  Senior secured term loan (net of discount/issuance): $311 million
+       — $325M face refinanced Aug 13, 2025 at 12.5%, maturing Aug 2030
+  Mortgage loan (net):                                $19 million
+  Total interest-bearing debt:                        $330 million (excludes operating leases)
+
+Full Year 2025 highlights:
+  Revenue:                                            $656 million
+  Operating cash flow:                                $73 million
+  Free cash flow:                                     $38 million
+  Net loss:                                           $140 million (incl. $105M one-time non-cash charges)
+
+Market data (retrieval 2026-04-25):
+  Stock price (April 24, 2026):                       $1.03
+  Market capitalization (April 21, 2026):             $424.25 million
+  Shares outstanding:                                 359.53 million
+  Beta (5Y monthly, Yahoo):                           1.73
+
+Sources:
+- Cresco Labs Q4 2025 press release (Mar 5, 2026)
+- Yahoo Finance key stats
+- companiesmarketcap.com / stockanalysis.com market cap data

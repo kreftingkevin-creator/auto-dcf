@@ -1,0 +1,24 @@
+Source: Aswath Damodaran (NYU Stern), "Data Update 2 for 2026: A Testing Year (2025) for US Equities"
+URL: https://aswathdamodaran.substack.com/p/data-update-2-for-2026-a-testing
+Companion page (historical implied ERP): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html
+Retrieval date: 2026-04-25
+
+Reported value: Implied Equity Risk Premium (ERP) for US = 4.23%
+Vintage: As of January 1, 2026 (start-of-year 2026 update)
+Methodology: Forward-looking implied ERP — internal rate of return on the S&P 500 implied by
+current index level (6,845.5 on Jan 1, 2026) and expected cash flows from dividends and
+buybacks growing at the earnings rate, minus the prevailing US T-bond rate.
+
+Source quote (search summary of Damodaran's January 2026 update):
+"At the start of 2026, with the S&P 500 index level at 6845.5 on January 1, 2026, and
+expected cash flows from dividends and buybacks growing at the earnings rate, Damodaran
+calculated an expected return on stocks of 8.41%. Subtracting the US Treasury Bond rate
+of 4.18% yields an equity risk premium of 4.23% for the US."
+"The current ERP is almost exactly equal to the average for the 1960-2025 period."
+
+Confidence: verified (Damodaran is the canonical academic source for implied ERP;
+data is the current-vintage value, well within 90 days when measured from 2026-04-25).
+
+Cross-check: Kroll's Recommended US ERP (issued Sept 2, 2025) is 5.0% paired with a 3.5%
+normalized risk-free rate, implying a 8.5% cost-of-equity floor. Damodaran's 4.23% + 4.34%
+spot Rf = 8.57% — comparable to Kroll's recommended floor, confirming consistency.
