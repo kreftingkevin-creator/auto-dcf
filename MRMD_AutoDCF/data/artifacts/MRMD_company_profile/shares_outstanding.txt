@@ -1,0 +1,30 @@
+Source: MariMed 2025 DEF 14A proxy statement (filed April 30, 2025) and various market data services
+URLs:
+- https://ir.marimedinc.com/sec-filings/all-sec-filings/content/0001522767-25-000041/proxydocument20252024finan.htm
+- https://www.alphaquery.com/stock/MRMD/fundamentals/annual/weighted-average-shares-outstanding
+- https://ir.marimedinc.com/sec-filings/all-sec-filings/content/0001522767-25-000224/mrmd-20250930.htm (Q3 2025 10-Q)
+Retrieved: 2026-04-25
+
+Excerpts:
+From 2025 proxy statement (record date April 15, 2025):
+"On the Record Date, MariMed had 388,709,677 shares of common stock and 4,908,333 shares of
+Series B Convertible Preferred Stock outstanding."
+
+From AlphaQuery / GuruFocus:
+"MariMed Inc. (MRMD) had Weighted-Average Shares Outstanding (Basic) of 379.15M for the most
+recently reported fiscal year, ending 2024-12-31."
+
+From StockTitan summary of FY2025 8-K:
+"MariMed reported 2025 revenue of $159.8 million, up slightly from $157.7 million in 2024,
+while GAAP net loss widened to $14.5 million from $12.4 million." Subsequent shares outstanding
+reported as 397.9M (April 10, 2026 record date in 2026 proxy).
+
+Best available diluted weighted-average shares for the most recent reported full fiscal year
+(FY 2024, year ended Dec 31, 2024): approximately 379 million (basic). Diluted is typically
+equal to or slightly above basic when in a net loss position; under U.S. GAAP, when net loss
+is reported, dilutive securities are anti-dilutive and excluded so diluted = basic. Therefore
+weighted-average diluted shares outstanding for FY2024 ~= 379.15 million.
+
+Confidence: medium - the 379.15M figure is from third-party aggregators; exact figure should
+be confirmed from the 10-K (Note on Earnings Per Share). Total common shares outstanding as
+of April 15, 2025 (proxy record date) = 388,709,677 (verified).

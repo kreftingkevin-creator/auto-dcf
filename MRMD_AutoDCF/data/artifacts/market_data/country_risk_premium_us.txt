@@ -1,0 +1,31 @@
+Source: Aswath Damodaran (NYU Stern), Country Risk Premium tables and "Data Update 4 for 2026: A Risk Journey around the World!"
+URL (table): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html
+URL (commentary): https://aswathdamodaran.substack.com/p/data-update-4-for-2026-a-risk-journey
+Last updated by source: January 5, 2026
+Retrieval date: 2026-04-25
+
+Selected value for AutoDCF: country_risk_premium = 0.00 (0%)
+Justification: The United States is treated as a mature equity market in the Damodaran
+framework. The "mature market premium" (4.21% in the 2026 update) IS the equity risk
+premium and is applied with no additional country risk premium for valuations of US-
+domiciled companies whose cash flows originate in the US. AutoDCF convention (per the
+step_00e spec) is to set CRP = 0 for the US and Canada with this justification documented.
+
+Nuance noted (not used as the CRP input but recorded for transparency):
+Following Moody's May 2025 downgrade of the US sovereign rating from Aaa to Aa1, Damodaran's
+2026 framework attaches a 0.27% US default spread to derive the mature market premium:
+Mature market ERP (4.21%) = US implied ERP (4.48%) - US default spread (0.27%).
+For an analyst who chooses to load US sovereign risk separately, CRP_US = 0.27%. AutoDCF
+uses the simpler convention (CRP = 0) consistent with the step spec; the 0.27% default
+spread is therefore implicitly captured inside the 4.23% implied ERP we use, slightly
+overstating the "mature market" baseline by ~2 bps when combined this way (immaterial for
+WACC sensitivity).
+
+Source quote (search summary of Damodaran 2026 country-risk update):
+"Rather than use the US equity risk premium as the mature market premium, Damodaran
+adjusted that premium (4.48%) down to take out the US default spread (0.27%), to arrive
+at the mature market premium of 4.21%."
+"The 4.21% mature market premium becomes the equity risk premium for the eleven countries
+that continue to have Aaa ratings."
+
+Confidence: verified (canonical source; CRP=0 is the standard treatment for the US).

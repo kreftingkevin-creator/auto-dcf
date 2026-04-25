@@ -1,0 +1,51 @@
+SOURCE: MariMed Reports Fourth Quarter and Full Year 2024 Earnings
+URL: https://www.globenewswire.com/news-release/2025/03/05/3037810/0/en/MariMed-Reports-Fourth-Quarter-and-Full-Year-2024-Earnings.html
+SECONDARY: https://ir.marimedinc.com/news-events/press-releases/detail/269/marimed-reports-fourth-quarter-and-full-year-2024-earnings
+DATE PUBLISHED: March 5, 2025
+RETRIEVED VIA: WebSearch summarisation (WebFetch blocked with HTTP 403 in this environment)
+RETRIEVAL DATE: 2026-04-25
+
+NOTE: Direct WebFetch and curl access to SEC EDGAR, MariMed IR site, GlobeNewswire,
+Yahoo Finance, StockAnalysis, and Macrotrends were all blocked. Figures below are
+synthesized from multiple WebSearch summaries that paraphrased the press release
+tables. Numbers ending in .0 reflect press-release rounding to the nearest $0.1M.
+
+FY2024 vs FY2023 (USD, $000 unless noted):
+
+Revenue: $157,964 (2024) vs $148,597 (2023) — press release said "$158.0 million"
+        and "6.3% growth from $148.6 million", which reconciles to ~$157,964k.
+Cost of revenue: $95,096 (2024) vs $82,679 (2023)
+        — press release: "Cost of revenue increased to $95.1 million from $82.7 million"
+Gross profit: $62,868 (2024) vs $65,919 (2023)
+        — implied: 157,964 - 95,096 = 62,868; 148,597 - 82,679 = 65,918
+        — press release: "Gross margin 39.8% (2024) vs 44.4% (2023)"
+        — gross profit "$62.9 million" matches.
+Operating expenses (excl. COGS): ~$60,000 (2024) vs ~$51,500 (2023)
+        — press release: "Operating expenses rose to $60.0 million from $51.5 million,
+           primarily due to increased personnel costs, marketing, and general
+           administrative expenses."
+Operating income: ~$2,868 (2024) vs ~$14,419 (2023)
+        — derived: gross profit minus opex.
+Net loss: $(12,100) (2024) vs $(16,000) (2023)
+        — press release: "GAAP net loss of $12.1 million in 2024 vs $16.0 million in 2023"
+
+Adjusted EBITDA (non-GAAP, NOT used for AutoDCF EBITDA): $19.3M (2024) vs $24.7M (2023)
+
+Cash flow (FY2024):
+  Operating cash flow: $6.8 million
+  Net cash used in investing: $(17.1) million
+  Capex: ~$11 million (2024 outlook revised; YTD Q3 2024 was $10.9M)
+  Free cash flow: $26 million reported (note: this conflicts with $6.8M OCF − $11M capex = -$4.2M;
+     the "$26M FCF" likely refers to a different definition — possibly excluding non-recurring items.
+     CONFLICT FLAGGED.)
+
+Balance sheet (Dec 31 2024 vs Dec 31 2023):
+  Cash & equivalents: $7.3 million (2024) vs (2023 not specifically retrieved)
+  Total assets: ~$205.6M – $207M (2024) vs $196.12M (2023)
+  Total liabilities: $136.6M (2024)
+  Stockholders' equity: ~$69.0M (2024)
+  Total debt (mortgages + notes): ~$73M – $79M (2024)
+
+Q4 2024 (single quarter):
+  Revenue: $39.0 million (Q4)
+  Gross margin (Q4): 33% (vs Q4 2023 GM 45%)

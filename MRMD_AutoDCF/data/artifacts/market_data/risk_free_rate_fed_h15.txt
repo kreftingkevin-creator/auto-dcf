@@ -1,0 +1,24 @@
+Source: Federal Reserve H.15 — Selected Interest Rates (Daily) release
+URL: https://www.federalreserve.gov/releases/h15/
+Cross-reference: FRED DGS10 (https://fred.stlouisfed.org/series/DGS10)
+Series: DGS10 — Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis
+Retrieval date: 2026-04-25
+
+Most recent values (per H.15 release dated April 23, 2026 and end-of-week market data):
+- 2026-04-21: 4.30%
+- 2026-04-23: 4.34% (most recent H.15 publication)
+- 2026-04-24: 4.31% (Friday close, secondary source: Advisor Perspectives "Treasury Yields Snapshot: April 24, 2026" and Trading Economics)
+
+Selected value for AutoDCF risk-free rate: 4.34%
+Reasoning: Use the official Federal Reserve H.15 release (last update April 23, 2026) as the
+authoritative central-bank source. The Friday close (4.31%) is one basis point below the
+Thursday H.15 print and inside the 90-day audit window.
+
+Source quote (search summary, Federal Reserve H.15):
+"On April 23, 2026, the 10-year Treasury yield was 4.34%, according to the Federal Reserve's
+H.15 Selected Interest Rates release."
+
+Source quote (Advisor Perspectives, Treasury Yields Snapshot April 24, 2026):
+"the yield on the 10-year note finished April 24, 2026 at 4.31%"
+
+Confidence: verified (primary central-bank source; rate well within 90-day window).

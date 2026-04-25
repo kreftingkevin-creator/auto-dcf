@@ -1,0 +1,118 @@
+field,value,unit,scenario,fy,source_doc,source_page,source_quote,retrieval_date,confidence,rationale
+vol_growth,0.06,pct,best,FY2026,,,,,estimated,"Bull: 6% Y1; rec rebound + adult-use OH/MD ramp. CAGR 2022-2025 was 6.0%/yr — bull keeps that pace."
+vol_growth,0.05,pct,best,FY2027,,,,,estimated,"Bull continues ~5% as new markets contribute"
+vol_growth,0.04,pct,best,FY2028,,,,,estimated,"Bull tapers to 4%"
+vol_growth,0.03,pct,best,FY2029,,,,,estimated,"Bull: 3%"
+vol_growth,0.025,pct,best,FY2030,,,,,estimated,"Bull terminal-approach: 2.5%"
+vol_growth,0.025,pct,base,FY2026,,,,,estimated,"Base 2.5% Y1: FY24-FY25 was only 1.2% (post-MA price compression). Modest reacceleration."
+vol_growth,0.03,pct,base,FY2027,,,,,estimated,"OH adult-use full-year contribution"
+vol_growth,0.025,pct,base,FY2028,,,,,estimated,
+vol_growth,0.02,pct,base,FY2029,,,,,estimated,
+vol_growth,0.02,pct,base,FY2030,,,,,estimated,"Base TGR proxy"
+vol_growth,-0.02,pct,worst,FY2026,,,,,estimated,"Bear: -2%; further wholesale price erosion + MD/MA price compression"
+vol_growth,0.00,pct,worst,FY2027,,,,,estimated,
+vol_growth,0.005,pct,worst,FY2028,,,,,estimated,
+vol_growth,0.01,pct,worst,FY2029,,,,,estimated,
+vol_growth,0.015,pct,worst,FY2030,,,,,estimated,
+gross_margin,0.40,pct,best,FY2026,,,,,estimated,"Bull GM: recovery to 40% as MD/OH ramp dilutes MA price compression. Hist FY22-FY25 range: 36.2%-47.7%."
+gross_margin,0.41,pct,best,FY2027,,,,,estimated,
+gross_margin,0.42,pct,best,FY2028,,,,,estimated,
+gross_margin,0.42,pct,best,FY2029,,,,,estimated,
+gross_margin,0.42,pct,best,FY2030,,,,,estimated,
+gross_margin,0.37,pct,base,FY2026,,,,,estimated,"Base: 37% — slight recovery from FY25's 36.2%"
+gross_margin,0.38,pct,base,FY2027,,,,,estimated,
+gross_margin,0.38,pct,base,FY2028,,,,,estimated,
+gross_margin,0.385,pct,base,FY2029,,,,,estimated,
+gross_margin,0.385,pct,base,FY2030,,,,,estimated,
+gross_margin,0.34,pct,worst,FY2026,,,,,estimated,"Bear: continued GM erosion to 34%"
+gross_margin,0.33,pct,worst,FY2027,,,,,estimated,
+gross_margin,0.33,pct,worst,FY2028,,,,,estimated,
+gross_margin,0.33,pct,worst,FY2029,,,,,estimated,
+gross_margin,0.33,pct,worst,FY2030,,,,,estimated,
+sga_pct,0.34,pct,best,FY2026,,,,,estimated,"Bull SGA% ratio: opex leverage as revenue grows. Historical FY22-FY25 range 29%-38%."
+sga_pct,0.33,pct,best,FY2027,,,,,estimated,
+sga_pct,0.32,pct,best,FY2028,,,,,estimated,
+sga_pct,0.31,pct,best,FY2029,,,,,estimated,
+sga_pct,0.30,pct,best,FY2030,,,,,estimated,
+sga_pct,0.37,pct,base,FY2026,,,,,estimated,"Base: SGA% holds near FY24/25 levels of ~38% then leverages slightly"
+sga_pct,0.36,pct,base,FY2027,,,,,estimated,
+sga_pct,0.355,pct,base,FY2028,,,,,estimated,
+sga_pct,0.35,pct,base,FY2029,,,,,estimated,
+sga_pct,0.345,pct,base,FY2030,,,,,estimated,
+sga_pct,0.40,pct,worst,FY2026,,,,,estimated,"Bear: SGA% expands further on weak revenue"
+sga_pct,0.40,pct,worst,FY2027,,,,,estimated,
+sga_pct,0.39,pct,worst,FY2028,,,,,estimated,
+sga_pct,0.385,pct,worst,FY2029,,,,,estimated,
+sga_pct,0.38,pct,worst,FY2030,,,,,estimated,
+capex_pct,0.04,pct,best,FY2026,,,,,estimated,"Bull capex: ~4% of revenue (modest expansion). Hist FY24=7%, FY25=3.1%"
+capex_pct,0.04,pct,best,FY2027,,,,,estimated,
+capex_pct,0.035,pct,best,FY2028,,,,,estimated,
+capex_pct,0.03,pct,best,FY2029,,,,,estimated,
+capex_pct,0.03,pct,best,FY2030,,,,,estimated,"approaches maintenance D&A %"
+capex_pct,0.035,pct,base,FY2026,,,,,estimated,"Base: 3.5%, between FY24's 7% (expansion) and FY25's 3.1% (maintenance)"
+capex_pct,0.035,pct,base,FY2027,,,,,estimated,
+capex_pct,0.035,pct,base,FY2028,,,,,estimated,
+capex_pct,0.03,pct,base,FY2029,,,,,estimated,
+capex_pct,0.03,pct,base,FY2030,,,,,estimated,
+capex_pct,0.025,pct,worst,FY2026,,,,,estimated,"Bear: capex constrained at maintenance only"
+capex_pct,0.025,pct,worst,FY2027,,,,,estimated,
+capex_pct,0.025,pct,worst,FY2028,,,,,estimated,
+capex_pct,0.025,pct,worst,FY2029,,,,,estimated,
+capex_pct,0.025,pct,worst,FY2030,,,,,estimated,
+ar_days,28,days,best,FY2026,,,,,estimated,"Bull: AR days improve to 28. Hist range estimated 30-32."
+ar_days,28,days,best,FY2027,,,,,estimated,
+ar_days,28,days,best,FY2028,,,,,estimated,
+ar_days,28,days,best,FY2029,,,,,estimated,
+ar_days,28,days,best,FY2030,,,,,estimated,
+ar_days,31,days,base,FY2026,,,,,estimated,"Base: AR days hold flat at peer-median 31"
+ar_days,31,days,base,FY2027,,,,,estimated,
+ar_days,31,days,base,FY2028,,,,,estimated,
+ar_days,31,days,base,FY2029,,,,,estimated,
+ar_days,31,days,base,FY2030,,,,,estimated,
+ar_days,35,days,worst,FY2026,,,,,estimated,"Bear: AR days deteriorate to 35"
+ar_days,35,days,worst,FY2027,,,,,estimated,
+ar_days,35,days,worst,FY2028,,,,,estimated,
+ar_days,35,days,worst,FY2029,,,,,estimated,
+ar_days,35,days,worst,FY2030,,,,,estimated,
+inv_days,120,days,best,FY2026,,,,,estimated,"Bull: Inv days improve from FY24 ~129 to 120. (FY24 actual: 33.488/95.096*365 = 128.6)"
+inv_days,118,days,best,FY2027,,,,,estimated,
+inv_days,115,days,best,FY2028,,,,,estimated,
+inv_days,115,days,best,FY2029,,,,,estimated,
+inv_days,115,days,best,FY2030,,,,,estimated,
+inv_days,128,days,base,FY2026,,,,,estimated,"Base: Inv days flat at FY24 level of 128. Inv & AP MUST use COGS not Revenue (Known Trap #21)."
+inv_days,128,days,base,FY2027,,,,,estimated,
+inv_days,128,days,base,FY2028,,,,,estimated,
+inv_days,128,days,base,FY2029,,,,,estimated,
+inv_days,128,days,base,FY2030,,,,,estimated,
+inv_days,135,days,worst,FY2026,,,,,estimated,"Bear: inventory bloats further to 135 days as demand softens"
+inv_days,135,days,worst,FY2027,,,,,estimated,
+inv_days,135,days,worst,FY2028,,,,,estimated,
+inv_days,135,days,worst,FY2029,,,,,estimated,
+inv_days,135,days,worst,FY2030,,,,,estimated,
+ap_days,55,days,best,FY2026,,,,,estimated,"Bull: AP days extend to 55 (better trade credit). Hist FY24 estimated ~61."
+ap_days,55,days,best,FY2027,,,,,estimated,
+ap_days,55,days,best,FY2028,,,,,estimated,
+ap_days,55,days,best,FY2029,,,,,estimated,
+ap_days,55,days,best,FY2030,,,,,estimated,
+ap_days,61,days,base,FY2026,,,,,estimated,"Base: AP days flat at 61 (FY24 implied)"
+ap_days,61,days,base,FY2027,,,,,estimated,
+ap_days,61,days,base,FY2028,,,,,estimated,
+ap_days,61,days,base,FY2029,,,,,estimated,
+ap_days,61,days,base,FY2030,,,,,estimated,
+ap_days,70,days,worst,FY2026,,,,,estimated,"Bear: cash strain forces stretching payables to 70"
+ap_days,70,days,worst,FY2027,,,,,estimated,
+ap_days,70,days,worst,FY2028,,,,,estimated,
+ap_days,70,days,worst,FY2029,,,,,estimated,
+ap_days,70,days,worst,FY2030,,,,,estimated,
+terminal_growth_rate,0.025,pct,base,terminal,,,,,estimated,"Long-run nominal GDP proxy ~2.5%. Must be < WACC."
+terminal_growth_rate,0.030,pct,best,terminal,,,,,estimated,
+terminal_growth_rate,0.020,pct,worst,terminal,,,,,estimated,
+exit_ebitda_multiple,8.0,x,base,terminal,,,,,estimated,"Cannabis MSO comparable trading EV/EBITDA range 5x-12x; midpoint 8x"
+exit_ebitda_multiple,10.0,x,best,terminal,,,,,estimated,"Bull exit multiple"
+exit_ebitda_multiple,5.5,x,worst,terminal,,,,,estimated,"Bear exit multiple"
+annual_debt_repayment,5.0,USD_M,base,annual,,,,,estimated,"~$5M/year scheduled mortgage amortization"
+other_da_per_year,2.0,USD_M,base,annual,,,,,estimated,"ROU + intangible amortization not in PP&E base"
+statutory_tax_rate,0.26,pct,base,annual,,,,,verified,"US blended federal+state statutory; 280E disallowance modelled separately as effective tax uplift"
+effective_tax_rate_280e,0.55,pct,base,annual,,,,,estimated,"280E permanent disallowance pushes effective tax to ~55% on positive EBT (federal tax computed on gross profit). Used in projection IS."
+ppe_useful_life,7.0,years,base,annual,,,,,estimated,"Cannabis cultivation/processing equipment ~7yr useful life. Buildings 25-30yr; weighted ~7-10yr."
+debt_interest_rate,0.10,pct,base,annual,,,,,estimated,"Cannabis-sector debt typically 9-12%; Series B preferred restructuring 2031 implies similar"

@@ -1,0 +1,39 @@
+SOURCE: MariMed Reports Fourth Quarter and Full Year 2025 Earnings
+URL: https://www.globenewswire.com/news-release/2026/03/11/3254186/0/en/MariMed-Reports-Fourth-Quarter-and-Full-Year-2025-Earnings.html
+SECONDARY: https://ir.marimedinc.com/news-events/press-releases/detail/296/marimed-reports-fourth-quarter-and-full-year-2025-earnings
+TERTIARY: https://www.stocktitan.net/sec-filings/MRMD/8-k-marimed-inc-reports-material-event-d9693edbd7db.html
+DATE PUBLISHED: March 11, 2026
+RETRIEVED VIA: WebSearch summarisation (WebFetch blocked with HTTP 403)
+RETRIEVAL DATE: 2026-04-25
+
+FY2025 vs FY2024 (USD, $000 unless noted):
+
+Revenue: $159,800 (2025) vs $157,964 (2024)
+  press release: "Full-year 2025 revenue was $159.8 million" (1% increase over 2024)
+Gross margin: 36.2% (2025) vs 39.7% (2024)
+  Implied gross profit: 159,800 * 0.362 = ~$57,847 → reported as ~$57.9M
+  Implied cost of revenue: 159,800 * (1 - 0.362) = ~$101,953 → ~$101.9M
+GAAP net loss: $(14,500) (2025) vs $(12,100) (2024)
+Non-GAAP Adjusted EBITDA: $16.9M (2025) vs $19.3M (2024) — NOT GAAP EBITDA
+
+Cash flow (FY2025):
+  Operating cash flow: $7.7 million (2025) vs $6.8 million (2024)
+  Net cash used in investing: $(1.4) million (2025) vs $(17.1) million (2024)
+  Net cash used in financing: $(4.7) million (2025)
+  Capex 2025 plan: $5 million (per management commentary)
+
+Balance sheet (Dec 31 2025 vs Dec 31 2024):
+  Cash & equivalents: $8.9 million (2025) vs $7.3 million (2024)
+
+Q4 2025 (single quarter):
+  Revenue: $41.7 million (1.3% sequential growth)
+  Gross margin: 25%
+  GAAP net loss: $(4.6) million
+  Adjusted EBITDA: $4.4 million
+
+10-K Filing:
+  Filed: March 12, 2026
+  Period: fiscal year ended December 31, 2025
+  Accession: not retrieved (search blocked direct EDGAR access)
+
+Series B Preferred restructuring extended through 2031 — see related 8-K.

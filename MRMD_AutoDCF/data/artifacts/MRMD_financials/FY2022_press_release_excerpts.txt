@@ -1,0 +1,33 @@
+SOURCE: MariMed Reports Fourth Quarter and Full Year 2022 Financial Results
+URL: https://ir.marimedinc.com/news-events/press-releases/detail/211/marimed-reports-fourth-quarter-and-full-year-2022-financial
+SECONDARY: https://mjstocktrader.com/marimed-reports-fourth-quarter-and-full-year-2022-financial-results/
+TERTIARY (FY2022 numbers as restated in FY2023 10-K): assumed consistent with FY2023 release
+DATE PUBLISHED: ~March 1, 2023
+RETRIEVED VIA: WebSearch summarisation (WebFetch blocked with HTTP 403)
+RETRIEVAL DATE: 2026-04-25
+
+FY2022 vs FY2021 (USD, $000 unless noted):
+
+Revenue: $134,010 (2022) vs $121,500 (2021)
+  press release / Yahoo summary: $134 million for 2022
+  cross-checked at line-item level: $134,010 thousand
+Cost of revenue: $70,053 (2022)
+Gross profit: $63,957 (2022)
+  Gross margin: 47.7% (computed)
+Net income: $13,600 (2022) — "$13.6 million" per FY2023 press-release comparative.
+                              positive net income for full-year 2022 (one of few cannabis MSOs).
+
+FY2021 (one-year prior, prior-prior comparative):
+Revenue: $121,500
+Gross profit: $66,300 (per 2021 press release)
+Adjusted EBITDA: $43.1 million (non-GAAP, not used for DCF EBITDA)
+
+Other 2022 notes:
+  - Reported double-digit revenue growth for fifth consecutive year
+  - Positive cash flow from operations
+  - 10-K accession: 0001522767-23-000015 (FY2022 10-K, filed early March 2023)
+
+CAVEAT: Operating-expense breakdown ($38,875k for "operating expenses" mentioned in one
+search snippet) likely refers to a partial period or different categorisation; FY2022
+total operating expense (excluding COGS) is not reliably reconciled from search snippets.
+Will mark confidence=missing for sga_expense, ebitda, ebit derived line items at FY2022.

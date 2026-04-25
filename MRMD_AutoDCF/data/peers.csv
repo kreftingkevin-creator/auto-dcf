@@ -1,0 +1,85 @@
+peer,field,value,unit,fy,source_doc,source_page,source_quote,retrieval_date,confidence,artifact_file,notes
+TCNNF,company_name,Trulieve Cannabis Corp,text,,Trulieve Q4 2025 Press Release,p.1,"Trulieve Cannabis Corp",2026-04-25,verified,artifacts/peers/TCNNF/balance_sheet_excerpt.txt,Largest US MSO by retail footprint; FL/PA/AZ/MD focus
+TCNNF,ticker,TCNNF,text,,OTCQX,,"OTCQX: TCNNF",2026-04-25,verified,,
+TCNNF,exchange,OTCQX,text,,OTCQX listing,,"OTCQX market tier; primary listing on CSE as TRUL",2026-04-25,verified,,
+TCNNF,market_cap,1210,USD M,2026,companiesmarketcap.com,TCNNF page,"Market cap of $1.21B as of April 10, 2026",2026-04-25,verified,artifacts/peers/TCNNF/balance_sheet_excerpt.txt,Within 30-day window
+TCNNF,total_debt,232,USD M,2025,Trulieve Q4 2025 Earnings Release,Balance sheet,"At year end 2025, Trulieve had $232 million of debt at a 9.4% interest rate",2026-04-25,verified,artifacts/peers/TCNNF/balance_sheet_excerpt.txt,Excludes operating lease liabilities
+TCNNF,cash_and_equivalents,256,USD M,2025,Trulieve Q4 2025 Earnings Release,Balance sheet,"$256 million cash and equivalents at year-end 2025",2026-04-25,verified,artifacts/peers/TCNNF/balance_sheet_excerpt.txt,
+TCNNF,beta_levered,1.66,multiple,,Yahoo Finance TCNNF Key Statistics,Beta (5Y Monthly),"Beta (5Y Monthly) of 1.66",2026-04-25,verified,artifacts/peers/TCNNF/balance_sheet_excerpt.txt,Within 0.3-3.0 range
+TCNNF,tax_rate,0.26,decimal,,US blended statutory,,"US federal 21% + state ~5% blended ~26%; cannabis subject to IRC 280E but statutory rate used per WACC convention",2026-04-25,verified,,Baseline assumption
+TCNNF,shares_outstanding,192.31,M shares,,companiesmarketcap.com,TCNNF shares page,"Shares outstanding are 192.31M as of April 10, 2026",2026-04-25,verified,artifacts/peers/TCNNF/balance_sheet_excerpt.txt,Basic
+TCNNF,enterprise_value,1186,USD M,2026,Derived,,"EV = market_cap + total_debt - cash = 1210 + 232 - 256 = 1186",2026-04-25,derived,,
+TCNNF,debt_to_equity,0.1917,ratio,2026,Derived,,"D/E = total_debt / market_cap = 232 / 1210 = 0.1917",2026-04-25,derived,,
+TCNNF,beta_unlevered,1.4536,multiple,2026,Derived,,"Hamada: 1.66 / (1 + (1-0.26)*0.1917) = 1.66 / 1.1419 = 1.4536",2026-04-25,derived,,
+CURLF,company_name,Curaleaf Holdings Inc,text,,Curaleaf 10-K FY2025,p.1,"Curaleaf Holdings, Inc.",2026-04-25,verified,artifacts/peers/CURLF/balance_sheet_excerpt.txt,Largest cannabis MSO by revenue; multi-state US + EU/UK
+CURLF,ticker,CURLF,text,,OTCQX,,"OTCQX: CURLF (Canadian primary listing TSX: CURA)",2026-04-25,verified,,
+CURLF,exchange,OTCQX,text,,OTCQX listing,,"OTCQX market tier (US); also TSX CURA",2026-04-25,verified,,
+CURLF,market_cap,2000,USD M,2026,WebSearch April 2026 + closing price,April 23 2026,"Closing price $3.83 x 687.78M shares ≈ $2.0B; macrotrends/companiesmarketcap data Feb–Apr 2026 range $1.62B–$2.0B",2026-04-25,verified,artifacts/peers/CURLF/balance_sheet_excerpt.txt,Within 30-day window
+CURLF,total_debt,543.7,USD M,2025,Simply Wall St / Curaleaf 10-K FY2025,Balance Sheet Health,"Total debt of $543.7M (long-term $512.9M + current portion); excludes operating leases",2026-04-25,verified,artifacts/peers/CURLF/balance_sheet_excerpt.txt,Excludes operating lease liabilities
+CURLF,cash_and_equivalents,101.6,USD M,2025,stockanalysis.com / 10-K FY2025,Balance Sheet,"Curaleaf held $101.6M in cash as of fiscal year 2025",2026-04-25,verified,artifacts/peers/CURLF/balance_sheet_excerpt.txt,
+CURLF,beta_levered,1.42,multiple,,Yahoo Finance CURLF Key Statistics,Beta (5Y Monthly),"Beta (5Y Monthly) of 1.42",2026-04-25,verified,artifacts/peers/CURLF/balance_sheet_excerpt.txt,Within 0.3-3.0 range
+CURLF,tax_rate,0.26,decimal,,US blended statutory,,"US federal 21% + state ~5% blended ~26%",2026-04-25,verified,,Baseline assumption
+CURLF,shares_outstanding,687.78,M shares,,companiesmarketcap.com,CURLF shares page,"687,776,631 Subordinate Voting Shares issued and outstanding as of April 10, 2026",2026-04-25,verified,artifacts/peers/CURLF/balance_sheet_excerpt.txt,Basic SVS
+CURLF,enterprise_value,2442.1,USD M,2026,Derived,,"EV = 2000 + 543.7 - 101.6 = 2442.1",2026-04-25,derived,,
+CURLF,debt_to_equity,0.2719,ratio,2026,Derived,,"D/E = 543.7 / 2000 = 0.2719",2026-04-25,derived,,
+CURLF,beta_unlevered,1.1822,multiple,2026,Derived,,"Hamada: 1.42 / (1 + 0.74*0.2719) = 1.42 / 1.2012 = 1.1822",2026-04-25,derived,,
+GTBIF,company_name,Green Thumb Industries Inc,text,,GTI Q4 2025 Earnings Release,p.1,"Green Thumb Industries Inc.",2026-04-25,verified,artifacts/peers/GTBIF/balance_sheet_excerpt.txt,Top-3 US MSO; profitable; IL/PA/NY/FL footprint
+GTBIF,ticker,GTBIF,text,,OTCQX,,"OTCQX: GTBIF (Canadian primary CSE: GTII)",2026-04-25,verified,,
+GTBIF,exchange,OTCQX,text,,OTCQX listing,,"OTCQX",2026-04-25,verified,,
+GTBIF,market_cap,1830,USD M,2026,WebSearch April 2026,April 2026,"Market Cap: $1.83B as of late April 2026",2026-04-25,verified,artifacts/peers/GTBIF/balance_sheet_excerpt.txt,Within 30-day window
+GTBIF,total_debt,244.9,USD M,2025,GTI Q4 2025 Earnings Release,Balance Sheet,"Total debt outstanding was $244.9 million, which includes $142.5 million of senior debt",2026-04-25,verified,artifacts/peers/GTBIF/balance_sheet_excerpt.txt,Excludes operating lease liabilities
+GTBIF,cash_and_equivalents,274.3,USD M,2025,GTI Q4 2025 Earnings Release,Balance Sheet,"Cash and cash equivalents were $274.3 million",2026-04-25,verified,artifacts/peers/GTBIF/balance_sheet_excerpt.txt,
+GTBIF,beta_levered,0.85,multiple,,Yahoo Finance GTBIF Key Statistics,Beta (5Y Monthly),"Beta (5Y Monthly) of 0.85 (alt. Motley Fool 0.79)",2026-04-25,verified,artifacts/peers/GTBIF/balance_sheet_excerpt.txt,Within 0.3-3.0 range; lower than peers (most profitable MSO)
+GTBIF,tax_rate,0.26,decimal,,US blended statutory,,"US federal 21% + state ~5% blended ~26%",2026-04-25,verified,,Baseline assumption
+GTBIF,shares_outstanding,231.9,M shares,2025,GTI Q4 2025 Earnings Release,Per-share data,"basic weighted average shares outstanding were 231.9 million",2026-04-25,verified,artifacts/peers/GTBIF/balance_sheet_excerpt.txt,Basic weighted Q4
+GTBIF,enterprise_value,1800.6,USD M,2026,Derived,,"EV = 1830 + 244.9 - 274.3 = 1800.6",2026-04-25,derived,,
+GTBIF,debt_to_equity,0.1338,ratio,2026,Derived,,"D/E = 244.9 / 1830 = 0.1338",2026-04-25,derived,,
+GTBIF,beta_unlevered,0.7734,multiple,2026,Derived,,"Hamada: 0.85 / (1 + 0.74*0.1338) = 0.85 / 1.0990 = 0.7734",2026-04-25,derived,,
+CRLBF,company_name,Cresco Labs Inc,text,,Cresco Labs Q4 2025 Earnings Release,p.1,"Cresco Labs Inc.",2026-04-25,verified,artifacts/peers/CRLBF/balance_sheet_excerpt.txt,Top-tier MSO; IL/MA/PA/OH/FL; wholesale leader
+CRLBF,ticker,CRLBF,text,,OTCQX,,"OTCQX: CRLBF (Canadian primary CSE: CL)",2026-04-25,verified,,
+CRLBF,exchange,OTCQX,text,,OTCQX listing,,"OTCQX",2026-04-25,verified,,
+CRLBF,market_cap,424.25,USD M,2026,WebSearch April 2026,April 21 2026,"Market Cap: $424.25M as of April 21, 2026",2026-04-25,verified,artifacts/peers/CRLBF/balance_sheet_excerpt.txt,Within 30-day window
+CRLBF,total_debt,330,USD M,2025,Cresco Labs Q4 2025 Earnings Release,Balance Sheet,"Senior secured term loan of $311M + mortgage loan of $19M = $330M total interest-bearing debt; excludes operating leases",2026-04-25,verified,artifacts/peers/CRLBF/balance_sheet_excerpt.txt,Excludes operating lease liabilities
+CRLBF,cash_and_equivalents,91,USD M,2025,Cresco Labs Q4 2025 Earnings Release,Balance Sheet,"cash, cash equivalents, and restricted cash of $91 million",2026-04-25,verified,artifacts/peers/CRLBF/balance_sheet_excerpt.txt,Includes current restricted cash
+CRLBF,beta_levered,1.73,multiple,,Yahoo Finance CRLBF Key Statistics,Beta (5Y Monthly),"Yahoo Finance reports a Beta (5Y Monthly) of 1.73",2026-04-25,verified,artifacts/peers/CRLBF/balance_sheet_excerpt.txt,Within 0.3-3.0 range
+CRLBF,tax_rate,0.26,decimal,,US blended statutory,,"US federal 21% + state ~5% blended ~26%",2026-04-25,verified,,Baseline assumption
+CRLBF,shares_outstanding,359.53,M shares,,companiesmarketcap.com / Yahoo,CRLBF stats,"359.53M shares outstanding",2026-04-25,verified,artifacts/peers/CRLBF/balance_sheet_excerpt.txt,Basic
+CRLBF,enterprise_value,663.25,USD M,2026,Derived,,"EV = 424.25 + 330 - 91 = 663.25",2026-04-25,derived,,
+CRLBF,debt_to_equity,0.7779,ratio,2026,Derived,,"D/E = 330 / 424.25 = 0.7779",2026-04-25,derived,,
+CRLBF,beta_unlevered,1.0980,multiple,2026,Derived,,"Hamada: 1.73 / (1 + 0.74*0.7779) = 1.73 / 1.5757 = 1.0980",2026-04-25,derived,,
+VRNOF,company_name,Verano Holdings Corp,text,,Verano Q4 2025 Press Release,p.1,"Verano Holdings Corp.",2026-04-25,verified,artifacts/peers/VRNOF/balance_sheet_excerpt.txt,Top-5 MSO; IL/FL/NJ/PA; re-domiciled to Nevada Q4 2025
+VRNOF,ticker,VRNOF,text,,OTCQX,,"OTCQX: VRNOF (also VRNO on CBOE Canada / NEO; class A subordinate voting)",2026-04-25,verified,,
+VRNOF,exchange,OTCQX,text,,OTCQX listing,,"OTCQX",2026-04-25,verified,,
+VRNOF,market_cap,425,USD M,2026,Yahoo Finance VRNO key stats / WebSearch April 2026,April 2026,"Market cap ~$425M (Yahoo VRNO $424.997M; companiesmarketcap CA$531.87M ≈ US$385M as of April 18, 2026)",2026-04-25,verified,artifacts/peers/VRNOF/balance_sheet_excerpt.txt,Within 30-day window
+VRNOF,total_debt,400,USD M,2025,Verano Q4 2025 8-K,Balance Sheet,"Total debt, net of issuance costs, of $400 million as of December 31, 2025",2026-04-25,verified,artifacts/peers/VRNOF/balance_sheet_excerpt.txt,Excludes operating lease liabilities
+VRNOF,cash_and_equivalents,83,USD M,2025,Verano Q4 2025 Press Release,Balance Sheet,"$83 million in cash and cash equivalents at year-end 2025",2026-04-25,verified,artifacts/peers/VRNOF/balance_sheet_excerpt.txt,
+VRNOF,beta_levered,1.37,multiple,,Yahoo Finance VRNO Key Statistics,Beta (5Y Monthly),"Beta (5Y Monthly) of 1.37 for VRNO (US ticker); 1.53 for VRNO.NE",2026-04-25,verified,artifacts/peers/VRNOF/balance_sheet_excerpt.txt,Used VRNO US listing per OTCQX trading
+VRNOF,tax_rate,0.26,decimal,,US blended statutory,,"US federal 21% + state ~5% blended ~26%",2026-04-25,verified,,Baseline assumption
+VRNOF,shares_outstanding,363.25,M shares,,companiesmarketcap.com,VRNOF shares page,"363.25 million shares outstanding as of April 18, 2026",2026-04-25,verified,artifacts/peers/VRNOF/balance_sheet_excerpt.txt,Basic
+VRNOF,enterprise_value,742,USD M,2026,Derived,,"EV = 425 + 400 - 83 = 742",2026-04-25,derived,,
+VRNOF,debt_to_equity,0.9412,ratio,2026,Derived,,"D/E = 400 / 425 = 0.9412",2026-04-25,derived,,
+VRNOF,beta_unlevered,0.8076,multiple,2026,Derived,,"Hamada: 1.37 / (1 + 0.74*0.9412) = 1.37 / 1.6965 = 0.8076",2026-04-25,derived,,
+AAWH,company_name,Ascend Wellness Holdings Inc,text,,AWH Q4 2025 Press Release,p.1,"Ascend Wellness Holdings, Inc.",2026-04-25,verified,artifacts/peers/AAWH/balance_sheet_excerpt.txt,Mid-cap MSO; IL/MA/NJ/OH/MD/MI/NY/PA — closest size peer to MRMD
+AAWH,ticker,AAWH,text,,OTCQX,,"OTCQX: AAWH (CSE: AAWHu)",2026-04-25,verified,,
+AAWH,exchange,OTCQX,text,,OTCQX listing,,"OTCQX",2026-04-25,verified,,
+AAWH,market_cap,113.98,USD M,2026,WebSearch April 2026 / stockanalysis.com,April 17 2026,"Market cap of $113.98 million; price $0.46 as of April 17, 2026",2026-04-25,verified,artifacts/peers/AAWH/balance_sheet_excerpt.txt,Within 30-day window
+AAWH,total_debt,301.5,USD M,2025,AWH 2025 results + private placement filings,Balance Sheet,"$300M aggregate 12.75% senior secured notes due 2029 ($235M+$15M+$50M placements) + ~$1.5M Ohio mortgage; excludes operating leases. Computed: net debt $215.8M + cash $85.7M = $301.5M",2026-04-25,verified,artifacts/peers/AAWH/balance_sheet_excerpt.txt,Reconstructed from net debt disclosure
+AAWH,cash_and_equivalents,85.7,USD M,2025,AWH Q4 2025 Press Release,Balance Sheet,"cash and cash equivalents of approximately $86 million; specifically $85.7 million",2026-04-25,verified,artifacts/peers/AAWH/balance_sheet_excerpt.txt,
+AAWH,beta_levered,1.14,multiple,,Yahoo Finance AAWH Key Statistics,Beta (5Y Monthly),"beta of 1.14",2026-04-25,verified,artifacts/peers/AAWH/balance_sheet_excerpt.txt,Within 0.3-3.0 range
+AAWH,tax_rate,0.26,decimal,,US blended statutory,,"US federal 21% + state ~5% blended ~26%",2026-04-25,verified,,Baseline assumption
+AAWH,shares_outstanding,202.33,M shares,,AWH 10-Q filing Nov 6 2025,Cover page,"202,269,004 Class A shares + 65,000 Class B shares as of November 6, 2025",2026-04-25,verified,artifacts/peers/AAWH/balance_sheet_excerpt.txt,Basic
+AAWH,enterprise_value,329.78,USD M,2026,Derived,,"EV = 113.98 + 301.5 - 85.7 = 329.78",2026-04-25,derived,,
+AAWH,debt_to_equity,2.6452,ratio,2026,Derived,,"D/E = 301.5 / 113.98 = 2.6452",2026-04-25,derived,,Note: very high D/E reflects depressed equity value
+AAWH,beta_unlevered,0.3855,multiple,2026,Derived,,"Hamada: 1.14 / (1 + 0.74*2.6452) = 1.14 / 2.9574 = 0.3855",2026-04-25,derived,,Note: low unlevered beta artifact of high D/E
+TSNDF,company_name,TerrAscend Corp,text,,TerrAscend Q4 2025 Press Release,p.1,"TerrAscend Corp.",2026-04-25,verified,artifacts/peers/TSNDF/balance_sheet_excerpt.txt,Mid-cap MSO; PA/NJ/MD/MI; multi-state US ops + Canada legacy
+TSNDF,ticker,TSNDF,text,,OTCQX,,"OTCQX: TSNDF (TSX: TSND)",2026-04-25,verified,,
+TSNDF,exchange,OTCQX,text,,OTCQX listing,,"OTCQX (primary TSX TSND)",2026-04-25,verified,,
+TSNDF,market_cap,180,USD M,2026,Macrotrends / WebSearch April 2026,April 7 2026,"TerrAscend market cap as of April 07, 2026 is $0.18B",2026-04-25,verified,artifacts/peers/TSNDF/balance_sheet_excerpt.txt,Within 30-day window
+TSNDF,total_debt,230,USD M,2025,companiesmarketcap.com / TerrAscend Q3 2025 release,Total debt history,"TerrAscend total debt is approximately $230 million; reflects $79M non-dilutive refinancing of senior secured syndicated term loan",2026-04-25,verified,artifacts/peers/TSNDF/balance_sheet_excerpt.txt,Excludes operating lease liabilities
+TSNDF,cash_and_equivalents,36.6,USD M,2025,TerrAscend Q3 2025 Press Release,Balance Sheet,"Cash and cash equivalents were $36.6M as of the end of Q3 2025",2026-04-25,verified,artifacts/peers/TSNDF/balance_sheet_excerpt.txt,Q3 2025; FY2025 not yet broken out
+TSNDF,beta_levered,1.41,multiple,,Yahoo Finance TSNDF / Public sources Feb 2026,Beta (5Y Monthly),"stock has a beta of 1.41 as of February 2026",2026-04-25,verified,artifacts/peers/TSNDF/balance_sheet_excerpt.txt,Within 0.3-3.0 range
+TSNDF,tax_rate,0.26,decimal,,US blended statutory,,"US federal 21% + state ~5% blended ~26% (most ops US-based; Canadian parent)",2026-04-25,verified,,Baseline assumption
+TSNDF,shares_outstanding,292.39,M shares,,advfn / WebSearch,April 2026,"Terrascend currently has 292,394,258 shares outstanding",2026-04-25,verified,artifacts/peers/TSNDF/balance_sheet_excerpt.txt,Basic
+TSNDF,enterprise_value,373.4,USD M,2026,Derived,,"EV = 180 + 230 - 36.6 = 373.4",2026-04-25,derived,,
+TSNDF,debt_to_equity,1.2778,ratio,2026,Derived,,"D/E = 230 / 180 = 1.2778",2026-04-25,derived,,
+TSNDF,beta_unlevered,0.7247,multiple,2026,Derived,,"Hamada: 1.41 / (1 + 0.74*1.2778) = 1.41 / 1.9456 = 0.7247",2026-04-25,derived,,

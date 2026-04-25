@@ -1,0 +1,25 @@
+Trulieve Cannabis Corp (TCNNF) — Balance Sheet excerpt
+Source: Trulieve Q4 2025 / Full Year 2025 Earnings Release (Feb 26, 2026) and stockanalysis.com balance sheet page
+URL: https://investors.trulieve.com/2026-02-26-Trulieve-Reports-Fourth-Quarter-and-Full-Year-2025-Results-with-60-Gross-Margin-and-Record-Cash-Flow-Generation
+URL: https://stockanalysis.com/quote/otc/TCNNF/financials/balance-sheet/
+
+Key items as of December 31, 2025:
+  Cash and cash equivalents:                          ~$255.5 million ($256M per press release)
+  Total interest-bearing debt:                        ~$232 million (year-end 2025, weighted-average rate ~9.4%)
+       — Long-term portion:                           $136.7 million
+       — Includes $140M of new 2030 senior secured notes (issued during 2025)
+       — Excludes operating lease liabilities
+  During 2025: redeemed $368M of 2026 senior secured notes; repaid $15.8M mortgage
+  Debt-to-equity ratio:                               0.12x (FY2025)
+  Current ratio:                                      4.43x
+
+Market data (retrieval 2026-04-25):
+  Stock price ~$6.40 (April 2026)
+  Market capitalization:                              ~$1.21 billion (companiesmarketcap, April 10, 2026)
+  Beta (5Y monthly, Yahoo):                           1.66
+  Shares outstanding:                                 192.31 million (April 10, 2026)
+
+Sources:
+- Press release: investors.trulieve.com (Feb 26, 2026)
+- Yahoo Finance / stockanalysis.com balance sheet page (TCNNF)
+- companiesmarketcap.com market cap & shares outstanding pages

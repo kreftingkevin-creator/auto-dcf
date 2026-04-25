@@ -1,0 +1,32 @@
+Curaleaf Holdings (CURLF) — Balance Sheet excerpt
+Source: Curaleaf FY2025 financial statements (filed in March 2026); stockanalysis.com / Simply Wall St
+URLs:
+  https://stockanalysis.com/quote/otc/CURLF/financials/balance-sheet/
+  https://simplywall.st/stocks/us/pharmaceuticals-biotech/otc-curl.f/curaleaf-holdings/health
+  https://ir.curaleaf.com/financial-results
+
+Key items as of December 31, 2025:
+  Cash and short-term investments:                    $107.5 million
+  Cash and cash equivalents:                          $101.6 million
+  Long-term debt:                                     $512.9 million
+  Total debt (incl. current portion):                 $543.7 million (interest-bearing, excludes operating leases)
+  Total assets:                                       $2.9 billion
+  Total liabilities:                                  $2.0 billion
+  Total shareholder equity:                           $886.2 million
+  Debt-to-equity (book):                              61.3%
+
+Recent capital actions (April 2026):
+  Board authorized normal course issuer bid for up to 34.39 million subordinate voting shares
+  (5% buyback program, ~$83M)
+
+Market data (retrieval 2026-04-25):
+  Stock price (April 23, 2026):                       $3.83 (intraday); 52-wk range $0.73 – $5.05
+  Subordinate voting shares outstanding (Apr 10, 2026): 687,776,631
+  Approx market cap:                                  ~$2.0 billion (Feb 16, 2026 was $1.64B; recovered with cannabis re-rating)
+  Beta (5Y monthly, Yahoo):                           1.42
+
+Sources:
+- Curaleaf Investor Relations financial results page
+- stockanalysis.com balance sheet
+- Simply Wall St health snapshot
+- prnewswire.com share repurchase program announcement (April 2026)

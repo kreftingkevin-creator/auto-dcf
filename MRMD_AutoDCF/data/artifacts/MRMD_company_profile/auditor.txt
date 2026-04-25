@@ -1,0 +1,14 @@
+Source: StockTitan summary of MariMed DEF 14A (2026 proxy statement); PCAOB inspection report
+URLs:
+- https://www.stocktitan.net/sec-filings/MRMD/def-14a-marimed-inc-definitive-proxy-statement-878da47ad872.html
+- https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2024-021-m-k.pdf
+Retrieved: 2026-04-25
+
+Excerpt:
+"M&K CPAs PLLC is the independent auditor for fiscal year ending December 31, 2026. Additionally,
+M&K has been the company's independent auditor since 2018."
+
+"M&K CPAS, PLLC (Headquartered in Houston, Texas)" - PCAOB-registered audit firm.
+
+Auditor: M&K CPAs, PLLC (Houston, Texas) - serves as MariMed's independent registered public
+accounting firm and audited the FY2024 (December 31, 2024) financial statements.
