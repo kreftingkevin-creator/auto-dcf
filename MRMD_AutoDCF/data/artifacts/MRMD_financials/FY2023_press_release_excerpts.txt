@@ -1,0 +1,31 @@
+SOURCE: MariMed Reports Fourth Quarter and Full Year 2023 Earnings
+URL: https://www.globenewswire.com/news-release/2024/03/06/2841832/0/en/MariMed-Reports-Fourth-Quarter-and-Full-Year-2023-Earnings.html
+SECONDARY: https://ir.marimedinc.com/news-events/press-releases/detail/242/marimed-reports-fourth-quarter-and-full-year-2023-earnings
+TERTIARY (industry coverage):
+  https://mjbizdaily.com/marijuana-mso-marimed-reports-revenue-growth-to-148-6-million-net-loss-in-2023/
+  https://www.stocktitan.net/news/MRMD/mari-med-reports-fourth-quarter-and-full-year-2023-ktxnlwapjbch.html
+DATE PUBLISHED: March 6, 2024
+RETRIEVED VIA: WebSearch summarisation (WebFetch blocked with HTTP 403)
+RETRIEVAL DATE: 2026-04-25
+
+FY2023 vs FY2022 (USD, $000 unless noted):
+
+Revenue: $148,597 (2023) vs $134,010 (2022)
+  press release: "$148.6 million for the year ended December 31, 2023"
+  cross-checked against MJ Biz Daily summary: "marijuana revenue growth to $148.6M"
+Cost of revenue: $82,679 (2023) vs $70,053 (2022)
+Gross profit: $65,919 (2023) vs $63,957 (2022)
+  press release: "GAAP gross margin of 44%" (2023)
+Operating expenses: $51,500 (2023) — "primarily due to increased personnel costs"
+Net loss: $(16,000) (2023) vs net income of $13,600 (2022)
+  press release: "Net loss of $16.0 million in 2023, compared to a profit of $13.6 million in 2022"
+
+Adjusted EBITDA (non-GAAP, NOT EBITDA for AutoDCF): $24.7 million (2023)
+
+Q4 2023 (single quarter):
+  Revenue: $38.9 million
+  Net loss: $(10.1) million
+
+Other notes:
+  - 721 employees at Dec 31, 2023 (643 full-time)
+  - Filed 10-K accession 0001522767-24-000007 (covers FY2023)
